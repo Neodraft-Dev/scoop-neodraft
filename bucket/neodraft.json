@@ -1,0 +1,51 @@
+{
+  "version": "0.1.0",
+  "description": "Free coding for all ages, from blocks to SIMD and shaders",
+  "homepage": "https://neodraft.pages.dev",
+  "license": {
+    "identifier": "Freeware",
+    "url": "https://neodraft.pages.dev/eula"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/turtle170/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-win-x64.zip",
+      "hash": "291c5a042589d1c2ff5f355eb82b59dc28602417b46c1185acd9a598e5c61a0d",
+      "extract_dir": "neodraft"
+    },
+    "arm64": {
+      "url": "https://github.com/turtle170/neodraft-releases/releases/download/v0.1.0/neodraft-0.1.0-win-arm64.zip",
+      "hash": "7b7515ce3139c13254159be931a102ae766d9f755d60ee733eae57007051d803",
+      "extract_dir": "neodraft"
+    }
+  },
+  "bin": [
+    [
+      "Neodraft.exe",
+      "neodraft"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "Neodraft.exe",
+      "Neodraft"
+    ]
+  ],
+  "checkver": {
+    "url": "https://neodraft.pages.dev/latest.json",
+    "jsonpath": "$.version"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/turtle170/neodraft-releases/releases/download/v$version/neodraft-$version-win-x64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/turtle170/neodraft-releases/releases/download/v$version/neodraft-$version-win-arm64.zip"
+      }
+    },
+    "hash": {
+      "url": "https://github.com/turtle170/neodraft-releases/releases/download/v$version/SHA256SUMS",
+      "regex": "$sha256\\s+$basename"
+    }
+  }
+}
