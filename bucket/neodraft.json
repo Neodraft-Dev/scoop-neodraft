@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Free coding for all ages, from blocks to SIMD and shaders",
   "homepage": "https://neodraft.pages.dev",
   "license": {
@@ -8,13 +8,13 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v2.0.0/neodraft-2.0.0-win-x64.zip",
-      "hash": "080dc74cc67bbdbaf5da4a993138ffe4ff9992287f3f9046fb7cb2242c3c7cc2",
+      "url": "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v2.1.0/neodraft-2.1.0-win-x64.zip",
+      "hash": "84e1f6e026d2e58782c87b3a621873e716406624bb56948ebb3e2ac6a86ff31d",
       "extract_dir": "neodraft"
     },
     "arm64": {
-      "url": "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v2.0.0/neodraft-2.0.0-win-arm64.zip",
-      "hash": "f8d6233fb3825c7f60cee2d5e18ffc443adad7d798d6a505249b406d669b2c19",
+      "url": "https://github.com/Neodraft-Dev/neodraft-releases/releases/download/v2.1.0/neodraft-2.1.0-win-arm64.zip",
+      "hash": "99f10b8f7c107c2b74d160b58e7efe418a2047aff10db26f4dbeb7a754d17daa",
       "extract_dir": "neodraft"
     }
   },
